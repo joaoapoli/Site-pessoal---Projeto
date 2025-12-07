@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João Apolinário - Site Pessoal</title>
+
+    <style>
+        
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            min-height: 100vh; 
+            display: flex;
+            flex-direction: column;
+        }
+
+        header { 
+            background-color: #333; 
+            color: white; 
+            padding: 1em 0; 
+            position: sticky; 
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul { 
+            list-style: none; 
+            padding: 0; 
+            margin: 0; 
+            text-align: center; 
+        }
+        
+        nav ul li { 
+            display: inline; 
+            margin: 0 15px; 
+        }
+        
+        nav ul li a { 
+            color: white; 
+            text-decoration: none; 
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #5e5e5c; 
+        }
+
+        
+        section { 
+            display: none; 
+            padding: 40px 10%; 
+            flex-grow: 1; 
+        }
+        
+        .ativa {
+            display: block; 
+        }
+       
+
+        
+        #contato { 
+            background-color: #f4f4f4; 
+        }
+
+        footer {
+            margin-top: auto; 
+            text-align: center;
+            padding: 10px;
+            background-color: #333;
+            color: white;
+            font-size: 0.8em;
+        }
+        
+        
+        form div {
+            margin-bottom: 15px;
+        }
+        form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        form input[type="text"], 
+        form input[type="email"], 
+        form textarea {
+            width: 100%;
+            padding: 10px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        form textarea {
+            resize: vertical;
+        }
+        form button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1em;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#sobre-mim">Sobre Mim</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="sobre-mim" class="ativa">
+        <h2> Sobre Mim</h2>
+        <p>Olá, me chamo João Apolinário, tenho 20 anos e estudo Tecnologia de banco de dados na UNINTER. Sou apaixonado por tecnologia e tudo oque envolve esse meio, estou sempre buscando conhecer de tudo um pouco, acredito que a abundância de conhecimento seja uma das melhores formas de se viver. </p>
+         <p>Antes de começar a cursar banco de dados, eu também fui aluno da Universidade Federal do Paraná, onde cursei Ciências Econômicas por aproximadamente 2 semestres, onde pude fazer muitos amigos e me aprofundar nos temas socio econômicos da vida, apesar do meu gosto pelo assunto, não posso desconsiderar o fato de que meu forte sempre foi tecnologia, logo decidir migrar para outro curso, onde eu poderia exercer minha paixão original. </p>
+
+         <p> No que diz respeito ao meu lado profissional, atualmente eu trabalho na concessionária Chevrolet Metrosul, onde atuo como auxiliar administrativo. Também já atuei como estagiário no Sebrae PR, onde eu trabalhava auxiliando em projetos, no setor conhecido como Regional Leste. </p>
+    </section>
+
+    <section id="portfolio">
+        <h2> Portfólio</h2>
+        <p>Aqui está um projeto que eu realizei recentemente</p>
+        
+        <article>
+            <h3>Projeto 1: Test Case para a empresa Contraktor</h3>
+            <p><strong>Tecnologias:</strong> Word, postman e HTML</p>
+            <p><strong>Descrição:</strong> Nesse projeto eu pude desenvolver uma série de testes utilitários referentes aos sistemas de cadastro da empresa Contraktor, onde pude localizar inclusive uma falha de direcionamento na área de cadastro do site. explicando brevemente; ao tentar criar múltiplas contas com um mesmo E-mail, o site permitiu prosseguir com a criação da conta com um E-mail já cadastrado no site, sem que fosse exibida uma mensagem de erro ou algo semelhante.</p>
+            <p> Felizmente pude repassar esse test case diretamente ao CEO da Contraktor, logo mostrei e comentei com o mesmo a respeito da falha, e fui informado de que seria corrigida em breve. </p>
+        </article>
+    </section>
+
+    <section id="formacao">
+        <h2> Formação</h2>
+        
+        <article>
+            <h3>UNINTER </h3>
+            <p><strong>Curso:</strong> Tecnologia de Banco de Dados</p>
+            <p><strong>Período:</strong> 2025 - 2027 (previsto)</p>
+        </article>
+
+        <article>
+            <h3> UFPR</h3>
+            <P><strong>Curso:</strong> Economia</P>
+            <p><strong>Período:</strong> 2024 - 2028 (autalmente trancado)</p>
+        </article>
+        
+        <article>
+            <h3>Ensino Fundamental e Médio</h3>
+            <p><strong>Instituição:</strong> Colégio Militar de Curitiba</p>
+            <p><strong>Período:</strong> 2017 - 2023</p>
+        </article>
+    </section>
+
+    <section id="contato">
+        <h2> Contato</h2>
+        <p>Ficaria feliz em receber seu contato!</p>
+        
+        <form action="#" method="POST">
+            <div>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+            </div>
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div>
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+            </div>
+            <button type="submit">Enviar</button>
+        </form>
+        
+        <p><strong>Ou entre em contato por:</strong></p>
+        <ul>
+            <li><strong>Email:</strong> apolinariojoao62@gmail.com</li>
+            <li><strong>LinkedIn:</strong> <a href="www.linkedin.com/in/joão-apolinário-1972412a9" target="_blank">www.linkedin.com/in/joão-apolinário-1972412a9</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 João Apolinário. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const links = document.querySelectorAll('nav a'); 
+
+            links.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault(); 
+
+                   
+                    const secaoAtiva = document.querySelector('.ativa');
+                    if (secaoAtiva) {
+                        secaoAtiva.classList.remove('ativa');
+                    }
+
+                    
+                    const targetId = e.target.getAttribute('href'); 
+                    
+                    
+                    const novaSecao = document.querySelector(targetId);
+                    if (novaSecao) {
+                        novaSecao.classList.add('ativa');
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
